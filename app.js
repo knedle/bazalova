@@ -46,7 +46,8 @@
       .replace(/`([^`]+)`/g, "<code>$1</code>")
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
-      .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+      .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/(^|\s)(https?:\/\/[^\s<]+?)([.,;:)]?)(?=\s|$)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>$3');
     const out = [];
     let list = null, para = [], quote = [], table = [];
     const closeList = () => { if (list) { out.push(`</${list}>`); list = null; } };
@@ -182,7 +183,6 @@
         e.target.textContent = "Zkopírováno ✓";
       };
     }
-    $("promptText").textContent = state.prompt;
   }
 
   // ---------- routing ----------
@@ -208,6 +208,19 @@
     localStorage.setItem("bazalova.kind", state.kind);
     renderList();
   }));
+  // About / Prompt v dialogu
+  const PAGES = {
+    about: () => fetch("about.md", { cache: "no-cache" }).then((r) => r.text()).then(md),
+    prompt: () => Promise.resolve(
+      `<h2>Prompt</h2><p>Stejný text dostávají všechny tři AI. Na místo <code>{{DATUM}}</code> a <code>{{TEXT}}</code> se dosadí datum a plné znění postu.</p><pre class="prompt-src">${esc(state.prompt)}</pre>`),
+  };
+  document.querySelectorAll("[data-page]").forEach((b) => b.addEventListener("click", async () => {
+    $("pageBody").innerHTML = await PAGES[b.dataset.page]();
+    $("page").showModal();
+  }));
+  $("page").querySelector(".close").onclick = () => $("page").close();
+  $("page").addEventListener("click", (e) => { if (e.target === $("page")) $("page").close(); });
+
   window.addEventListener("hashchange", () => select(location.hash.slice(1)));
 
   Promise.all([

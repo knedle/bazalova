@@ -9,6 +9,10 @@
 </head>
 <body>
 <header class="top">
+  <nav class="toplinks">
+    <button type="button" data-page="about">About</button>
+    <button type="button" data-page="prompt">Prompt</button>
+  </nav>
   <h1>Angelika Bazalová <span>investigativec, nebo fanatik?</span></h1>
   <p class="sub">Dlouhé posty z účtu <a href="https://x.com/GeGvendy" target="_blank" rel="noopener">@GeGvendy</a> a co na ně říkají tři různé AI. Stejný prompt, nezávislé odpovědi.</p>
 </header>
@@ -35,12 +39,13 @@
   <section class="col col-ai" aria-label="Rozbory AI">
     <div class="tabs" role="tablist" id="tabs"></div>
     <div id="analysis" role="tabpanel"></div>
-    <details class="prompt">
-      <summary>Použitý prompt</summary>
-      <pre id="promptText"></pre>
-    </details>
   </section>
 </main>
+
+<dialog id="page">
+  <button type="button" class="close" aria-label="Zavřít">×</button>
+  <div id="pageBody" class="ai-text"></div>
+</dialog>
 
 <script src="app.js"></script>
 </body>

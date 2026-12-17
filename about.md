@@ -1,0 +1,3 @@
+## O projektu
+
+*Text doplníme.*

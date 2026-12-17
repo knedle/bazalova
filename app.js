@@ -135,7 +135,7 @@
       <header class="post-head">
         <time>${new Date(p.date + "Z").toLocaleString("cs-CZ", { dateStyle: "long", timeStyle: "short" })}</time>
         <h2>${esc(titleOf(p))}</h2>
-        ${state.cls[p.id] ? `<div class="kind k-${kindOf(p)}" title="${esc(state.cls[p.id].reason || "")}">${KINDS[kindOf(p)] || kindOf(p)}</div>` : ""}
+        ${state.cls[p.id] && kindOf(p) !== "investigativa" ? `<div class="kind k-${kindOf(p)}" title="${esc(state.cls[p.id].reason || "")}">${KINDS[kindOf(p)] || kindOf(p)}</div>` : ""}
         <div class="src">
           Zdroj: <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace("https://", ""))}</a>
           ${p.reply ? `<span class="tag">odpověď @${esc(p.replyTo || "?")}</span>` : ""}

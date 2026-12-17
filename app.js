@@ -8,8 +8,18 @@
     "červenec", "srpen", "září", "říjen", "listopad", "prosinec"];
 
   const $ = (id) => document.getElementById(id);
-  const state = { posts: [], analyses: {}, prompt: "", current: null,
-    ai: localStorage.getItem("bazalova.ai") || "gemini" };
+  const KINDS = {
+    investigativa: "tváří se jako investigativa",
+    hranicni: "hraniční: komentář s fakty",
+    komentar: "komentář / dojem",
+  };
+  const state = { posts: [], analyses: {}, cls: {}, prompt: "", current: null,
+    ai: localStorage.getItem("bazalova.ai") || "gemini",
+    kind: localStorage.getItem("bazalova.kind") || "investigativa" };
+  const kindOf = (p) => state.cls[p.id]?.kind || "neurceno";
+  const titleOf = (p) => state.cls[p.id]?.topic || p.title;
+  const kindOk = (p) => state.kind === "vse" ||
+    kindOf(p) === "investigativa" || (state.kind === "hranicni" && kindOf(p) === "hranicni");
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -69,11 +79,12 @@
   function renderList() {
     const q = $("q").value.trim().toLowerCase();
     const only = $("onlyAnalyzed").checked;
-    const items = state.posts.filter((p) =>
+    const items = state.posts.filter((p) => kindOk(p) &&
       (!only || analyzedCount(p.id) > 0) &&
       (!q || p.text.toLowerCase().includes(q) || p.title.toLowerCase().includes(q)));
 
-    $("count").textContent = `${items.length} z ${state.posts.length} příspěvků`;
+    $("count").textContent = `${items.length} z ${state.posts.length} dlouhých postů`;
+    document.querySelectorAll("[data-kind]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.kind === state.kind));
 
     let html = "", lastMonth = "";
     for (const p of items) {
@@ -82,9 +93,9 @@
       if (month !== lastMonth) { html += `<h3 class="month">${month}</h3>`; lastMonth = month; }
       const n = analyzedCount(p.id);
       const dots = AIS.map((a) => `<i class="dot ${a.key} ${state.analyses[p.id]?.[a.key]?.text ? "on" : ""}" title="${a.name}"></i>`).join("");
-      html += `<a href="#${p.id}" class="item ${p.id === state.current?.id ? "active" : ""}" data-id="${p.id}">
+      html += `<a href="#${p.id}" class="item k-${kindOf(p)} ${p.id === state.current?.id ? "active" : ""}" data-id="${p.id}">
         <span class="meta"><time>${fmtDate(p.date)}</time><span class="dots" aria-label="${n} ze 3 rozborů">${dots}</span></span>
-        <span class="title">${esc(p.title)}</span>
+        <span class="title">${esc(titleOf(p))}</span>
       </a>`;
     }
     $("list").innerHTML = html || `<p class="empty">Nic nenalezeno.</p>`;
@@ -102,7 +113,8 @@
     $("post").innerHTML = `
       <header class="post-head">
         <time>${new Date(p.date + "Z").toLocaleString("cs-CZ", { dateStyle: "long", timeStyle: "short" })}</time>
-        <h2>${esc(p.title)}</h2>
+        <h2>${esc(titleOf(p))}</h2>
+        ${state.cls[p.id] ? `<div class="kind k-${kindOf(p)}" title="${esc(state.cls[p.id].reason || "")}">${KINDS[kindOf(p)] || kindOf(p)}</div>` : ""}
         <div class="src">
           Zdroj: <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace("https://", ""))}</a>
           ${p.reply ? `<span class="tag">odpověď @${esc(p.replyTo || "?")}</span>` : ""}
@@ -171,14 +183,20 @@
   });
   $("q").addEventListener("input", renderList);
   $("onlyAnalyzed").addEventListener("change", renderList);
+  document.querySelectorAll("[data-kind]").forEach((b) => b.addEventListener("click", () => {
+    state.kind = b.dataset.kind;
+    localStorage.setItem("bazalova.kind", state.kind);
+    renderList();
+  }));
   window.addEventListener("hashchange", () => select(location.hash.slice(1)));
 
   Promise.all([
     fetch("data/posts.json").then((r) => r.json()),
     fetch("data/analyses.json").then((r) => r.json()).catch(() => ({})),
     fetch("prompt.md").then((r) => r.text()).catch(() => ""),
-  ]).then(([posts, analyses, prompt]) => {
-    state.posts = posts; state.analyses = analyses; state.prompt = prompt;
-    select(location.hash.slice(1) || posts[0]?.id);
+    fetch("data/classification.json").then((r) => r.json()).catch(() => ({})),
+  ]).then(([posts, analyses, prompt, cls]) => {
+    state.posts = posts; state.analyses = analyses; state.prompt = prompt; state.cls = cls;
+    select(location.hash.slice(1) || posts.find(kindOk)?.id || posts[0]?.id);
   });
 })();

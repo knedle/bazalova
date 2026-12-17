@@ -1,0 +1,1287 @@
+{
+ "2133360000802185266": {
+  "kind": "investigativa",
+  "topic": "Strategie proti HPV a očkování dospívajících",
+  "reason": "Rozsáhlá argumentace přes Gøtzscheho, Cochrane a studie s nárokem na rešerši."
+ },
+ "2132528677573267834": {
+  "kind": "komentar",
+  "topic": "Babišova debata na Primě a Fialova slabost",
+  "reason": "Reakce na televizní debatu s osobním pohledem, fakta jen jako kulisa."
+ },
+ "2131751533163270423": {
+  "kind": "komentar",
+  "topic": "Parodie na hledání ruských agentů (kauza Stehlík)",
+  "reason": "Deklarovaná parodie a satira."
+ },
+ "2131027431272124922": {
+  "kind": "komentar",
+  "topic": "Kauza Stehlík a kritika moci úředníky",
+  "reason": "Dojmy z poslechu pořadu a názorová úvaha o loajalitě."
+ },
+ "2129908689658171526": {
+  "kind": "hranicni",
+  "topic": "Vymáhání dluhů ČT kanceláří Havel & Partners",
+  "reason": "Opírá se o data z ČT a čísla, ale převažuje polemika a komentář."
+ },
+ "2129549259213078609": {
+  "kind": "investigativa",
+  "topic": "Drony Nemesis a spor kolem armády a Řehky",
+  "reason": "Rekonstrukce kauzy z faktů o dodavateli dronů a vazbách."
+ },
+ "2128650471078318473": {
+  "kind": "investigativa",
+  "topic": "USAID dokumenty Batch 2 a Information Resilience Council",
+  "reason": "Rozbor konkrétních zveřejněných dokumentů, částek a nástrojů."
+ },
+ "2125703348359705070": {
+  "kind": "hranicni",
+  "topic": "Spotřební koše ve školních jídelnách a Agrofert",
+  "reason": "Vlastní výpočty a odkaz na doporučení, ale převážně polemika."
+ },
+ "2125349658369097797": {
+  "kind": "komentar",
+  "topic": "Článek Aktuálně o seznamu kolaborantů",
+  "reason": "Osobní reakce na článek o sobě."
+ },
+ "2123589630360420458": {
+  "kind": "investigativa",
+  "topic": "Iniciativa Česko funguj a její sponzoři",
+  "reason": "Citace sponzorů a zdrojů (Seznam, DenikN), odborná literatura a rozbor financování neziskovek tvoří jádro textu."
+ },
+ "2123412827113193916": {
+  "kind": "hranicni",
+  "topic": "Spor Zlámalová vs Pokorná a prověrka šéfa ÚOHS",
+  "reason": "Kombinace shrnutí kauzy, jmen a financování neziskovek s komentářem."
+ },
+ "2123168357927264702": {
+  "kind": "komentar",
+  "topic": "Obsazení moci institucemi a progresivní levice",
+  "reason": "Názorová argumentace s odkazem na knihu, bez rešerše."
+ },
+ "2123112826575147313": {
+  "kind": "komentar",
+  "topic": "Protesty, pandemický zákon a vláda naslouchající ulici",
+  "reason": "Po celém textu převažuje názor na reakci vlády na protesty, pandemický zákon je jen jeden příklad."
+ },
+ "2123078307876901245": {
+  "kind": "hranicni",
+  "topic": "Bezpečnostní prověrky veřejných funkcionářů (Mlsna, Dvořáček)",
+  "reason": "Úvaha doplněná konkrétním případem a předpisy."
+ },
+ "2122800474655265178": {
+  "kind": "komentar",
+  "topic": "Odhad počtu lidí na Letné pomocí AI",
+  "reason": "Reakce na kritiky a hádka; popis AI odhadu je jen kulisa."
+ },
+ "2122091789930938675": {
+  "kind": "investigativa",
+  "topic": "Odhady počtu demonstrantů na Letné a fyzika davu",
+  "reason": "Výpočetní analýza časových údajů a kapacity přístupů."
+ },
+ "2121688865039663329": {
+  "kind": "hranicni",
+  "topic": "Rada ČT a analýza zpravodajství o původu viru",
+  "reason": "Popisuje žádost a výsledek, ale s komentářem a bez podrobností."
+ },
+ "2121337707783983293": {
+  "kind": "komentar",
+  "topic": "Video Mináře a demonstrace na Letné",
+  "reason": "Názorové vymezení k videu, fakta málo."
+ },
+ "2120619008055468274": {
+  "kind": "investigativa",
+  "topic": "Floridská studie a JAMA studie o očkování v těhotenství",
+  "reason": "Rozbor metodiky a velikosti vzorků dvou studií."
+ },
+ "2120112251336114343": {
+  "kind": "hranicni",
+  "topic": "Observační studie, hliník ve vakcínách a dánská studie",
+  "reason": "Metodologický výklad se studiemi, ale polemický tón."
+ },
+ "2119904017304125937": {
+  "kind": "komentar",
+  "topic": "Oldřich Kaiser a reakce progresivistů",
+  "reason": "Satirický komentář."
+ },
+ "2117949802553934010": {
+  "kind": "hranicni",
+  "topic": "Polsko: protesty kolem Ústavního tribunálu",
+  "reason": "Reportážní shrnutí událostí s vlastním výkladem."
+ },
+ "2117548941470208381": {
+  "kind": "hranicni",
+  "topic": "Průzkum ČT o financování a jeho prezentace",
+  "reason": "Rozbor čísel průzkumu a titulku, silně polemické."
+ },
+ "2117242544874566000": {
+  "kind": "komentar",
+  "topic": "Polsko: soudkyně a konspirační teorie (satira)",
+  "reason": "Převážně ironický text."
+ },
+ "2116975407077511237": {
+  "kind": "investigativa",
+  "topic": "Benátská komise a spor o polské soudce",
+  "reason": "Vysvětlení role instituce a rekonstrukce kauzy Bereka."
+ },
+ "2116852215704875418": {
+  "kind": "investigativa",
+  "topic": "Polsko 2015: jmenování soudců Ústavního tribunálu",
+  "reason": "Rekonstrukce historie sporu s detaily a odkazem na zdroj."
+ },
+ "2116621604797255856": {
+  "kind": "investigativa",
+  "topic": "Polský Ústavní tribunál od roku 2015 po současnost",
+  "reason": "Chronologická rekonstrukce kauzy s daty a mandáty."
+ },
+ "2116504838720684506": {
+  "kind": "hranicni",
+  "topic": "Polský spor o soudce a polemika s Pavlem Šíkem",
+  "reason": "Historický výklad, ale zaměřený na polemiku."
+ },
+ "2116492109507125488": {
+  "kind": "investigativa",
+  "topic": "Pegasus v Polsku a stíhání Święczkowského",
+  "reason": "Fakta o nákupu, částkách a použití špionážního softwaru."
+ },
+ "2116463070369161338": {
+  "kind": "hranicni",
+  "topic": "Polsko: patová situace po návratu prezidenta",
+  "reason": "Aktuální shrnutí dění, přes fakta, ale se zabarvením."
+ },
+ "2116460725203804665": {
+  "kind": "investigativa",
+  "topic": "Převzetí polské veřejnoprávní televize v roce 2023",
+  "reason": "Datovaná rekonstrukce událostí s podrobnostmi."
+ },
+ "2116286233408049212": {
+  "kind": "hranicni",
+  "topic": "Polsko: obsazení Ústavního tribunálu policií",
+  "reason": "Shrnutí událostí s podrobnostmi, deklarované jako krátké shrnutí."
+ },
+ "2115884722643505274": {
+  "kind": "hranicni",
+  "topic": "Původ viru SARS-CoV-2 a žádost Radě ČT",
+  "reason": "Argumentace a odkaz na vyšetřování Kongresu, ale hlavně apel."
+ },
+ "2114870904215781674": {
+  "kind": "hranicni",
+  "topic": "Iniciativa Sníh a spike protein: rozbor výmluv",
+  "reason": "Bod po bodu polemika s odborným obsahem, bez uvedených zdrojů."
+ },
+ "2114727697825808610": {
+  "kind": "hranicni",
+  "topic": "Facebook varování u webu inFakta a Demagog",
+  "reason": "Pokus o zjištění mechanismu přes AI, ale slabé zdroje a komentář."
+ },
+ "2114656679593672877": {
+  "kind": "hranicni",
+  "topic": "Případ Čermák a trestní stíhání za propagaci terorismu",
+  "reason": "Shrnutí kauzy s právní kvalifikací, ale s komentářem."
+ },
+ "2114433214643085732": {
+  "kind": "komentar",
+  "topic": "Předseda Ústavního soudu Baxa na StarDance",
+  "reason": "Názorová reakce na veřejné vystoupení."
+ },
+ "2113996623961296988": {
+  "kind": "investigativa",
+  "topic": "Zrušení poplatků a jednací řád sněmovny",
+  "reason": "Procesní a historický rozbor změn jednacího řádu."
+ },
+ "2113183562153291944": {
+  "kind": "komentar",
+  "topic": "Spor o původ viru a Rada ČT",
+  "reason": "Převážně polemika a názor."
+ },
+ "2112856560829341982": {
+  "kind": "komentar",
+  "topic": "Přepis hovoru s redaktorkou Deníku N a žádost o pořad v ČT",
+  "reason": "Jádro je osobní příběh a přepis telefonátu s redaktorkou, údaj o 27 miliardách jen úvodem."
+ },
+ "2112839883823763703": {
+  "kind": "komentar",
+  "topic": "ČT a Konvalinka, původ viru",
+  "reason": "Výzva a osobní postoj, citace jen jako kulisa."
+ },
+ "2112478513055846688": {
+  "kind": "hranicni",
+  "topic": "Proočkovanost dětí v Praze a rozhodování rodičů",
+  "reason": "Několik tvrzení o statistice, ale bez zdrojů a s apelem."
+ },
+ "2111449640709013786": {
+  "kind": "hranicni",
+  "topic": "Pitvy po očkování a Iniciativa Sníh",
+  "reason": "Anotace podcastu s odkazy na patology, ale převážně polemika."
+ },
+ "2110654332525822353": {
+  "kind": "investigativa",
+  "topic": "Hoax o útocích na Yandex a poklesu ruských trollů",
+  "reason": "Rekonstrukce hoaxu s daty, místy a technickým vysvětlením (AS13238)."
+ },
+ "2109564451586220462": {
+  "kind": "hranicni",
+  "topic": "Očkování proti covidu, DNA kontaminace a rakovina",
+  "reason": "Vědecky znějící argumentace s fakty, ale převažuje spekulace a rétorika."
+ },
+ "2108590208199360575": {
+  "kind": "komentar",
+  "topic": "Prezidentova omluva a komunistická samokritika",
+  "reason": "Ironický komentář k projevu, fakta jen kulisa."
+ },
+ "2107469858816336079": {
+  "kind": "komentar",
+  "topic": "Havel, fráze a magický legalismus elit",
+  "reason": "Esejistický komentář s citacemi, bez rešerše."
+ },
+ "2107444753444819200": {
+  "kind": "hranicni",
+  "topic": "Výzva šéfredaktorů a minulost Otakara Foltýna",
+  "reason": "Komentář s konkrétními fakty (ÚOOÚ) a avízem navazující série."
+ },
+ "2107012466970394810": {
+  "kind": "hranicni",
+  "topic": "Patologie, pitvy a souvislost úmrtí s očkováním",
+  "reason": "Podcastový tip a přednáška Krüger, většinou řečnické otázky."
+ },
+ "2106292497664049662": {
+  "kind": "hranicni",
+  "topic": "Estonsko-ruská hranice a americké síly na Blízkém východě",
+  "reason": "Faktické pasáže o hranici a vojenských přesunech, ale s ironickou spekulací."
+ },
+ "2105235745078190527": {
+  "kind": "komentar",
+  "topic": "Kennedyho dieta: osobní zkušenost",
+  "reason": "Osobní zážitek bez faktického rozboru."
+ },
+ "2102736919792652316": {
+  "kind": "komentar",
+  "topic": "Lesbický bar v Massachusetts a povinné roušky",
+  "reason": "Převyprávění článku s humornými komentáři."
+ },
+ "2101978290781110687": {
+  "kind": "hranicni",
+  "topic": "Rok 1914 a dnešní militarizace Německa (OPLAN DEU)",
+  "reason": "Historická analogie s konkrétními daty, ale argumentačně komentářová."
+ },
+ "2099791382990709028": {
+  "kind": "komentar",
+  "topic": "Novinářská profese a kandidáti ve volbách",
+  "reason": "Úvaha nad cizím příspěvkem."
+ },
+ "2099561099372748892": {
+  "kind": "komentar",
+  "topic": "Úpadek politiky a role vědců za pandemie",
+  "reason": "Esej a názor, fakta minimální."
+ },
+ "2095484463962612065": {
+  "kind": "investigativa",
+  "topic": "Studie v Nano Today o lipidových nanonosičích a nádorech",
+  "reason": "Rozbor konkrétní recenzované studie s odkazem a výsledky."
+ },
+ "2095079698568982682": {
+  "kind": "hranicni",
+  "topic": "Amišové, autismus a spor s Konvalinkou",
+  "reason": "Polemika s odkazy na data a studii, ale převažuje spor."
+ },
+ "2094904405124387060": {
+  "kind": "hranicni",
+  "topic": "Amišové a autismus: Kirsch, Trump a Konvalinka",
+  "reason": "Shrnuje tvrzení a vyvrací je argumenty, ale v polemickém tónu."
+ },
+ "2094803470154949086": {
+  "kind": "hranicni",
+  "topic": "Kritika článku Deníku N o případu Komárek",
+  "reason": "Kritický rozbor stavby novinářského článku, silně komentářový."
+ },
+ "2094528300878123484": {
+  "kind": "hranicni",
+  "topic": "Kuperwasser a odhalitelnost signálu očkování v datech",
+  "reason": "Argumentace příkladem radonu, ale především převyprávění cizí tezí."
+ },
+ "2094137951672295571": {
+  "kind": "hranicni",
+  "topic": "Kauza Voráček a PCR před olympiádou",
+  "reason": "Rekonstrukce kauzy z paměti s údaji, ale s osobním podtextem."
+ },
+ "2093284675712160242": {
+  "kind": "hranicni",
+  "topic": "Hlavenka a přenos covidu vakcinovanými",
+  "reason": "Polemika s imunologickým výkladem, málo zdrojů."
+ },
+ "2091794196587762016": {
+  "kind": "investigativa",
+  "topic": "Střet zájmů SAV a firma Sensible Biotechnologies",
+  "reason": "Rešerše financování a vlastnické struktury s čísly a jmény."
+ },
+ "2090026070393184439": {
+  "kind": "investigativa",
+  "topic": "Cizí DNA ve vakcínách: vysvětlení mechanismů",
+  "reason": "Dlouhý výkladový text s odbornými tvrzeními a argumentací."
+ },
+ "2089702576031752567": {
+  "kind": "investigativa",
+  "topic": "Přezkum analýzy SAV o DNA ve vakcínách (McKernan a spol.)",
+  "reason": "Rozbor analýzy a metod měření s odkazy na odborníky."
+ },
+ "2088713961797464546": {
+  "kind": "komentar",
+  "topic": "Případ Komárek: obrana a doporučení knihy",
+  "reason": "Názor a doporučení, fakta jen okrajově."
+ },
+ "2088037280934203483": {
+  "kind": "hranicni",
+  "topic": "Případ Komárek: převyprávění článku Deníku N",
+  "reason": "Rekapituluje obsah článku, ale hodnotí a komentuje."
+ },
+ "2087072959722631310": {
+  "kind": "investigativa",
+  "topic": "Fauciho SMS o potratech a veřejná prohlášení",
+  "reason": "Citace zpráv a výroků s datem a konfrontací, forma kauzy."
+ },
+ "2086751857473446028": {
+  "kind": "investigativa",
+  "topic": "Odběry orgánů od pacientů se známkami života v USA",
+  "reason": "Rekonstrukce kauzy s případy, čísly vyšetřování a zdroji."
+ },
+ "2082748113672892677": {
+  "kind": "hranicni",
+  "topic": "Utajení statutárů Iniciativy Sníh a anonymita novinářů",
+  "reason": "Rešerše rejstříkového zákona, ale většina textu je polemika o anonymitě (Paukner, Šlerka)."
+ },
+ "2082210323163914458": {
+  "kind": "hranicni",
+  "topic": "Fauciho deník a následky očkování u politiků",
+  "reason": "Fakta o deníku, ale smíšená se spekulacemi o vakcíně."
+ },
+ "2080585503217209508": {
+  "kind": "komentar",
+  "topic": "Kartouz, profesor Beneš a CO2 na Měsíci",
+  "reason": "Sarkastická reakce na video."
+ },
+ "2078070072745099473": {
+  "kind": "komentar",
+  "topic": "Turek, koalice a Babiš",
+  "reason": "Politický komentář."
+ },
+ "2077308652394799276": {
+  "kind": "hranicni",
+  "topic": "Nehoda Turka: co se ví a neví o okolnostech",
+  "reason": "Seznam známých a neznámých faktů, ale převažují domněnky."
+ },
+ "2077146279977635921": {
+  "kind": "hranicni",
+  "topic": "Nehoda Turka: dopravní značení a trajektorie",
+  "reason": "Rozbor videa a značek, ale spekulativní."
+ },
+ "2074399828008649056": {
+  "kind": "komentar",
+  "topic": "Čestmír Strakatý, Buchtík a Reflex",
+  "reason": "Osobní polemika a vzpomínky."
+ },
+ "2074145625067716815": {
+  "kind": "hranicni",
+  "topic": "Štít demokracie a evropské financování neziskovek",
+  "reason": "Komentář s faktickou částí o EU strategii, spekulativní o motivech."
+ },
+ "2072932672901398538": {
+  "kind": "hranicni",
+  "topic": "Kritika předběžného opatření Ústavního soudu",
+  "reason": "Sběr názorů právníků s odkazy, ale komentářový."
+ },
+ "2070634738943987932": {
+  "kind": "komentar",
+  "topic": "Kritika Ústavního soudu a Marek Antoš",
+  "reason": "Polemika bez nových faktů."
+ },
+ "2070212312276066493": {
+  "kind": "investigativa",
+  "topic": "Spor polského ústavního tribunálu s vládou od 2015",
+  "reason": "Historická rekonstrukce vývoje s daty a postupy."
+ },
+ "2070052116152934653": {
+  "kind": "komentar",
+  "topic": "Soudci Ústavního soudu a nesouhlasné stanovisko",
+  "reason": "Dojmy a hodnocení soudců, citace jen kulisa."
+ },
+ "2069906060584845349": {
+  "kind": "komentar",
+  "topic": "Předběžné opatření a Cyril Svoboda",
+  "reason": "Laická právní úvaha a dotaz."
+ },
+ "2069816764758729177": {
+  "kind": "komentar",
+  "topic": "Zdůvodnění předběžného opatření Ústavního soudu",
+  "reason": "Osobní hodnocení rozhodnutí."
+ },
+ "2068218982180516242": {
+  "kind": "investigativa",
+  "topic": "Gabbardová, zpravodajské služby a původ covidu",
+  "reason": "Přehled agentur, jejich pozic a Fauciho výpovědi."
+ },
+ "2068035033265217699": {
+  "kind": "hranicni",
+  "topic": "Konvalinka a původ viru SARS-CoV-2",
+  "reason": "Obžaloba s citáty a odkazy, ale převažuje polemika."
+ },
+ "2067336619695517856": {
+  "kind": "hranicni",
+  "topic": "Rozhovor s Thonem a spor s Hořejším o vakcíny",
+  "reason": "Rekonstrukce rozhovoru s citacemi a odpovědi Hořejšího, ale hodnotící a osobně útočné."
+ },
+ "2059971680533975046": {
+  "kind": "komentar",
+  "topic": "Lidskoprávní agendy pod ministerstvy",
+  "reason": "Osobní názor a výtky lidskoprávním institucím, citace Šimánkové jen jako výchozí bod."
+ },
+ "2058129101303550020": {
+  "kind": "komentar",
+  "topic": "Polemika o kombinovaném očkování kojenců",
+  "reason": "Polemika s uživatelem, fakta jen jako argumenty v hádce."
+ },
+ "2057574760683336094": {
+  "kind": "hranicni",
+  "topic": "Případ kojence po čtyřech vakcínách a Offitův model",
+  "reason": "Rekonstrukce případu a Offitovy studie, ale v silně emotivním, urážlivém tónu."
+ },
+ "2057136052284907852": {
+  "kind": "hranicni",
+  "topic": "Slyšení whistleblowera CIA o původu covidu",
+  "reason": "Referuje o senátním slyšení s fakty, ale převažuje komentář."
+ },
+ "2057002109589950974": {
+  "kind": "komentar",
+  "topic": "Ivermectin a odpověď diskutujícímu",
+  "reason": "Argumentace v diskusi bez dokladů, převážně názor."
+ },
+ "2056645767515832399": {
+  "kind": "hranicni",
+  "topic": "Metodika srovnání očkovaných a neočkovaných (HVE)",
+  "reason": "Podrobný metodický rozbor dat a studií, ale v polemice s konkrétním lékařem."
+ },
+ "2056294507251904961": {
+  "kind": "hranicni",
+  "topic": "Reakce na graf nadměrné úmrtnosti z VUT",
+  "reason": "Věcné výhrady k analýze úmrtnosti, ale hodně sarkasmu a spekulací."
+ },
+ "2056140231103971791": {
+  "kind": "hranicni",
+  "topic": "Situace kolem MAHA, FDA a primárky Cassidyho",
+  "reason": "Přehled dění v USA s fakty, ale s komentářem a radostí z výsledku."
+ },
+ "2048698167265226935": {
+  "kind": "hranicni",
+  "topic": "Studie plodnosti očkovaných žen",
+  "reason": "Metodický rozbor studie F. Fürsta a limitů dat, ale i osobní názor."
+ },
+ "2046716991495631014": {
+  "kind": "komentar",
+  "topic": "Výzva k mluvení o očkovací praxi",
+  "reason": "Apel a názor, fakta o očkování nedonošených jen v obecné rovině."
+ },
+ "2046335600135971317": {
+  "kind": "hranicni",
+  "topic": "Relativní a absolutní účinnost vakcín",
+  "reason": "Výklad pojmů s čísly k chřipkové vakcíně, ale bez citovaných zdrojů a s polemikou."
+ },
+ "2045778215151563104": {
+  "kind": "komentar",
+  "topic": "Atestace a titul histologa u Šrámka",
+  "reason": "Osobní výpad s právním výkladem titulů, bez doložení."
+ },
+ "2044800734072328256": {
+  "kind": "komentar",
+  "topic": "Stížnost na Českou televizi k očkování",
+  "reason": "Informace o stížnosti Radě ČT, ale jde o osobní vyjádření a pozvánku."
+ },
+ "2043722982241997030": {
+  "kind": "komentar",
+  "topic": "Rozhlasová hra o klinické studii Pfizeru",
+  "reason": "Propagace seriálu s krátkým faktickým úvodem."
+ },
+ "2043346841429758393": {
+  "kind": "hranicni",
+  "topic": "Úmrtí teenagerky a energetické nápoje",
+  "reason": "Popis kauzy z pitvy a žaloby, ale hodnocení a spekulace převažují."
+ },
+ "2040438586613395884": {
+  "kind": "komentar",
+  "topic": "Průzkumy iRozhlas a transgender sportovkyně",
+  "reason": "Polemika s kritikou, bez vlastních faktických zjištění."
+ },
+ "2038634289382805630": {
+  "kind": "komentar",
+  "topic": "Reakce Seznamu a Babišovi",
+  "reason": "Odpověď v diskusi, fakta (smlouva s Hradem) jen zmíněna."
+ },
+ "2037468828230185367": {
+  "kind": "investigativa",
+  "topic": "Avenier, Maďar a Vít: očkovací agenda",
+  "reason": "Spojuje jména, firmu a čísla z výročních zpráv do kauzy v novinářském stylu."
+ },
+ "2037178814791365047": {
+  "kind": "komentar",
+  "topic": "Polemika s Hajdúchem o chřipkové vakcíně",
+  "reason": "Polemická reakce na odpověď odborníka, fakta jen okrajově."
+ },
+ "2037046344582299754": {
+  "kind": "investigativa",
+  "topic": "Důkazy o přínosu chřipkové vakcíny (Jefferson, Doshi)",
+  "reason": "Rešerše studií a čísel (NNV 71, Cleveland) s odkazy v novinářské formě."
+ },
+ "2036726149099716706": {
+  "kind": "hranicni",
+  "topic": "Autorské právo a Pelíšky memy",
+  "reason": "Právní výklad zákona č. 121/2000 Sb. s citací §31, ale i názor."
+ },
+ "2035639417084272942": {
+  "kind": "hranicni",
+  "topic": "Svědectví toxikologa Sterze o vakcínách",
+  "reason": "Rozebírá výpověď a oficiální dokumenty, ale s korekcí vlastní chyby a komentářem."
+ },
+ "2035610706842677680": {
+  "kind": "komentar",
+  "topic": "Odpověď o neshodě kmenů chřipkových vakcín",
+  "reason": "Rychlá odpověď v diskusi, přebírá text o Jeffersonovi."
+ },
+ "2035496294953730385": {
+  "kind": "komentar",
+  "topic": "Omluva za chybu ohledně Sterze",
+  "reason": "Omluva s doplněním faktů o Sterzovi, převážně reakce."
+ },
+ "2035387910812283240": {
+  "kind": "investigativa",
+  "topic": "Slyšení Sterze v Bundestagu (RKI Files)",
+  "reason": "Rekonstruuje slyšení, pozadí vyšetřovacího výboru a odkazy na dokumenty."
+ },
+ "2034061892721803567": {
+  "kind": "investigativa",
+  "topic": "ACIP, FDA a Prasad: shrnutí dění v USA",
+  "reason": "Dlouhé chronologické shrnutí kauzy s odkazy na předchozí texty."
+ },
+ "2033189255023866300": {
+  "kind": "komentar",
+  "topic": "Člověk v tísni a zákon o neziskovkách",
+  "reason": "Osobní útok a názor na návrh zákona, bez doložených faktů."
+ },
+ "2032452946709876841": {
+  "kind": "investigativa",
+  "topic": "Trestní oznámení k dronům Nemesis a FPV Space",
+  "reason": "Cituje policejní usnesení a porovnává se článkem Seznamu, novinářský nárok."
+ },
+ "2032206567844479237": {
+  "kind": "hranicni",
+  "topic": "Překlad článku Aseema Malhotry z Telegraphu",
+  "reason": "Překlad cizího textu s krátkým úvodem, vlastní rešerše chybí."
+ },
+ "2031489812486615227": {
+  "kind": "hranicni",
+  "topic": "Hospodaření FPV Space a spolku Nemesis",
+  "reason": "Uvádí čísla z výsledovky a citace vyšetřovatelů, ale v polemice."
+ },
+ "2031368293722755188": {
+  "kind": "investigativa",
+  "topic": "Moravec, CEDMO a střet zájmů v ČT",
+  "reason": "Historie případů (Bez obalu, Koldinská) a financování CEDMO jako argumentace fakty."
+ },
+ "2030364345553625096": {
+  "kind": "komentar",
+  "topic": "mRNA vakcína proti chřipce a petice",
+  "reason": "Upoutávka na článek, petice a seriál, převažuje názor."
+ },
+ "2029919853826408637": {
+  "kind": "hranicni",
+  "topic": "Účinnost HPV vakcíny: přepočet studie",
+  "reason": "Přepočet čísel ze studie s IRR a intervalem, ale s anekdotou a osobním tónem."
+ },
+ "2029864699546771669": {
+  "kind": "hranicni",
+  "topic": "HPV vakcína: výklad studie a rizik",
+  "reason": "Rozbor limitů observační studie a čísel, ale s polemikou a odkazy bez ověření."
+ },
+ "2029682786920010152": {
+  "kind": "komentar",
+  "topic": "Reakce na studii o HPV vakcíně",
+  "reason": "Krátká kritika studie, převážně dojem a názor."
+ },
+ "2029196677182046417": {
+  "kind": "hranicni",
+  "topic": "Warner Bros, CNN a Bari Weiss",
+  "reason": "Přebírá zprávu NBC a rozvádí pozadí Weissové (NYT, Twitter Files), ale s hodnotícím komentářem."
+ },
+ "2028420237893181655": {
+  "kind": "komentar",
+  "topic": "Trump, Írán a Venezuela",
+  "reason": "Osobní spekulace o geopolitice, bez faktického rozboru."
+ },
+ "2027695031398600939": {
+  "kind": "komentar",
+  "topic": "Očkování proti hepatitidě B v USA",
+  "reason": "Názorový post s několika tvrzeními, bez zdrojů."
+ },
+ "2027502961744629900": {
+  "kind": "hranicni",
+  "topic": "Trumpova politika k tranzici nezletilých",
+  "reason": "Vyjmenovává konkrétní opatření, ale podává je jako osobní vděk."
+ },
+ "2026940681168564407": {
+  "kind": "hranicni",
+  "topic": "Odškodnění po očkování a Ústavní soud",
+  "reason": "Popisuje právní vývoj a roli úředníků, ale s emotivním komentářem a propagací podcastu."
+ },
+ "2026588875192258776": {
+  "kind": "komentar",
+  "topic": "Kauza Zuzany Krátké a Česká televize",
+  "reason": "Obhajoba a výpad proti ČT, fakta jen jako kulisa."
+ },
+ "2025862320698642623": {
+  "kind": "hranicni",
+  "topic": "Sterz a Peková: délka zbytkové DNA ve vakcínách",
+  "reason": "Rozebírá posudek a metodu Long-Range PCR, ale s vlastními interpretacemi a útoky."
+ },
+ "2025188051098505502": {
+  "kind": "komentar",
+  "topic": "Polemika o poklesu porodnosti",
+  "reason": "Odpověď v diskusi s argumentací bez vlastních dat."
+ },
+ "2024959487141085238": {
+  "kind": "hranicni",
+  "topic": "Důkazní břemeno u vakcín a plodnosti, studie Pfizeru",
+  "reason": "Polemika s faktickými body o designu studie, ale převážně argumentační."
+ },
+ "2024871399890813172": {
+  "kind": "investigativa",
+  "topic": "Rozbor tvrzení Jana Pačese o plazmidové DNA ve vakcínách",
+  "reason": "Bodový rozbor citovaných tvrzení s odborným argumentačním aparátem."
+ },
+ "2024812750535286880": {
+  "kind": "komentar",
+  "topic": "Polemika o studii Tomáše Fürsta a plodnosti",
+  "reason": "Odpověď v diskusi, argumenty a doporučení studií bez vlastní rešerše."
+ },
+ "2024529381410943470": {
+  "kind": "hranicni",
+  "topic": "Profil René Levinského a Bisopu, modelování covidu",
+  "reason": "Rekonstrukce kauzy s odkazy, ale silně hodnotící tón."
+ },
+ "2024439860409319669": {
+  "kind": "investigativa",
+  "topic": "Democracy Reporting International, data X a DSA",
+  "reason": "Financování neziskovky, soudní rozhodnutí a DSA, doplněno dotazem na AI."
+ },
+ "2024237979967864981": {
+  "kind": "investigativa",
+  "topic": "Zakázka na drony pro armádu a firma Schulz, Pojar",
+  "reason": "Rekonstrukce kauzy z novinového článku s čísly, daty a jmény."
+ },
+ "2023164892581110140": {
+  "kind": "komentar",
+  "topic": "Macinka v debatě s Hillary Clintonovou, vnímání veřejnosti",
+  "reason": "Dojmy a pozorování reakcí na sítích."
+ },
+ "2022975165420667314": {
+  "kind": "hranicni",
+  "topic": "Demokratický deficit EU a spitzenkandidaten",
+  "reason": "Institucionální fakta, ale v rámci komentáře k debatě."
+ },
+ "2022851672989421995": {
+  "kind": "investigativa",
+  "topic": "Vazby Clintona na Epsteina",
+  "reason": "Výčet faktů o návštěvách, letech a vyšetřování."
+ },
+ "2021900285136777636": {
+  "kind": "hranicni",
+  "topic": "Experimentální charakter mRNA vakcín",
+  "reason": "Řetězec faktických tvrzení o registraci, ale polemický podtext."
+ },
+ "2021710640596005173": {
+  "kind": "komentar",
+  "topic": "Povinné očkování v USA a ČR, polemika",
+  "reason": "Reakce v diskusi s fakty jen okrajově."
+ },
+ "2021702251417411671": {
+  "kind": "hranicni",
+  "topic": "Očkovací kalendář USA po změně CDC vs. Česko",
+  "reason": "Srovnání počtu nemocí a doporučení, doplněné názorem."
+ },
+ "2021277736606539786": {
+  "kind": "komentar",
+  "topic": "Polemika o studii vakcíny pro děti a těhotné",
+  "reason": "Osobní výpad v diskusi, fakta jako argument."
+ },
+ "2021268307207155723": {
+  "kind": "komentar",
+  "topic": "Pokles porodnosti a očkování, odpověď v diskusi",
+  "reason": "Spekulativní argumentace bez doložení."
+ },
+ "2021190768094843001": {
+  "kind": "komentar",
+  "topic": "Risk-benefit analýza očkování mladých",
+  "reason": "Názorová reakce s etickým apelem."
+ },
+ "2021019560787251614": {
+  "kind": "hranicni",
+  "topic": "Úmrtí v klinické studii Pfizeru podle příčin",
+  "reason": "Konkrétní čísla ze studie, ale interpretace a polemika."
+ },
+ "2020968376433058056": {
+  "kind": "hranicni",
+  "topic": "Očkování dětí, OpenSAFELY a myokarditida",
+  "reason": "Citace studie a příbalového letáku, v diskusním vlákně."
+ },
+ "2020953767575781621": {
+  "kind": "hranicni",
+  "topic": "Mechanismus mRNA vakcíny a spike protein",
+  "reason": "Popis mechanismu s odkazy na studie, spíše výklad a tvrzení."
+ },
+ "2020849028435443771": {
+  "kind": "komentar",
+  "topic": "Stížnost na pořad České televize o očkování",
+  "reason": "Formální stížnost a hodnocení debaty v TV."
+ },
+ "2018415440066687276": {
+  "kind": "komentar",
+  "topic": "Podcast o očkování proti RSV u novorozenců",
+  "reason": "Propagace podcastu a osobní úvod."
+ },
+ "2017567244574765394": {
+  "kind": "investigativa",
+  "topic": "Zdeněk Hel a Iniciativa Sníh, kdo za ní stál",
+  "reason": "Rešerše složení spolku, citací v médiích a zdrojů s odkazy."
+ },
+ "2017209792582828115": {
+  "kind": "hranicni",
+  "topic": "Motte-and-bailey v kauze Macinka a prezident",
+  "reason": "Komentář k mediálnímu spinu s vysvětlením pojmu."
+ },
+ "2016107050372100531": {
+  "kind": "komentar",
+  "topic": "Reportáž ČT o Otovi Klempířovi",
+  "reason": "Reakce na reportáž s citací historika."
+ },
+ "2015741452970549328": {
+  "kind": "hranicni",
+  "topic": "Spory kolem WHO, Koopmansová a původ viru",
+  "reason": "Jména a souvislosti, ale emotivní komentář."
+ },
+ "2015417913176441094": {
+  "kind": "komentar",
+  "topic": "Seminář ve sněmovně a DNA kontaminace vakcín",
+  "reason": "Pozvánka na seminář a propagace podcastů."
+ },
+ "2015026459111288953": {
+  "kind": "hranicni",
+  "topic": "Odchod USA z WHO a Rada míru",
+  "reason": "Fakta o odchodu USA a důvodech, v rámci názorového textu."
+ },
+ "2014993494880690541": {
+  "kind": "komentar",
+  "topic": "Členství v Radě míru, WEF a Ukrajina",
+  "reason": "Názorová úvaha s řečnickými otázkami."
+ },
+ "2014653559590080721": {
+  "kind": "hranicni",
+  "topic": "Jednání v Abú Zabí o válce na Ukrajině",
+  "reason": "Přehled delegací a stavu jednání s vlastním odhadem."
+ },
+ "2014005094702825859": {
+  "kind": "komentar",
+  "topic": "Trump a projev kanadského premiéra Carneyho",
+  "reason": "Sarkastická reakce na projev."
+ },
+ "2013593526416687393": {
+  "kind": "hranicni",
+  "topic": "Trump, jestřábi a výbor pro Gazu",
+  "reason": "Data a složení výboru, ale s komentářem."
+ },
+ "2010283410334310444": {
+  "kind": "komentar",
+  "topic": "Trump, EU a Evropa po zásahu ve Venezuele",
+  "reason": "Názorová esej bez rešeršní opory."
+ },
+ "2009577262203514895": {
+  "kind": "hranicni",
+  "topic": "Rozhovor Trumpa s NYT a hovor s Petrem",
+  "reason": "Převyprávění článku NYT s vlastní interpretací."
+ },
+ "2008804860846580174": {
+  "kind": "investigativa",
+  "topic": "Očkovací kalendáře USA, Česka a Dánska v číslech",
+  "reason": "Srovnání počtu nemocí a vpichů, kritika mediálního zpravodajství."
+ },
+ "2008147218482504002": {
+  "kind": "komentar",
+  "topic": "Legitimita Madura a OSN",
+  "reason": "Převážně polemika a hodnocení, fakta o uznání voleb jsou jen podklad."
+ },
+ "2007858337535152351": {
+  "kind": "hranicni",
+  "topic": "Reakce prezidenta Milei na pád Madura",
+  "reason": "Citace a kontext regionálních reakcí, bez vlastní analýzy."
+ },
+ "2004970202396504431": {
+  "kind": "komentar",
+  "topic": "Očkování proti chřipce a risk-benefit analýza",
+  "reason": "Etická a názorová argumentace bez vlastních dat."
+ },
+ "2004135003450478599": {
+  "kind": "komentar",
+  "topic": "Vánoční úvaha o zkušenosti z pandemie",
+  "reason": "Osobní reflexe."
+ },
+ "2002696873925070937": {
+  "kind": "komentar",
+  "topic": "Komentář Malého o pokutě pro Muska a EK",
+  "reason": "Polemika s komentářem, bez vlastních dat."
+ },
+ "2002553679350489375": {
+  "kind": "investigativa",
+  "topic": "Srovnání očkování v Dánsku a USA podle počtu injekcí",
+  "reason": "Rozpis očkovacího schématu s čísly a kritika prezentace CNN."
+ },
+ "2002027876825338245": {
+  "kind": "komentar",
+  "topic": "Americký očkovací kalendář po změně Kennedyho",
+  "reason": "Převážně satira a propagace článků, čísla jen jako kulisa."
+ },
+ "2000901529859961231": {
+  "kind": "komentar",
+  "topic": "Pokuta pro Muska a podvodné reklamy na FB",
+  "reason": "Odpověď v diskusi, osobní zkušenost."
+ },
+ "1999047403257708595": {
+  "kind": "hranicni",
+  "topic": "Reportáž ARD o poškozených očkováním",
+  "reason": "Podrobné převyprávění reportáže s obsahem."
+ },
+ "1999016231148400693": {
+  "kind": "komentar",
+  "topic": "Národní očkovací strategie a nová vláda",
+  "reason": "Názorový výklad rizik strategie, bez rešeršní opory."
+ },
+ "1998532914338824430": {
+  "kind": "hranicni",
+  "topic": "Dopis Rozalia k Národní očkovací strategii",
+  "reason": "Dopis a okolnosti schvalování strategie, ale spekulativní a v tónu komentáře."
+ },
+ "1997442511649091826": {
+  "kind": "hranicni",
+  "topic": "Trumpovo memorandum o očkovacích kalendářích",
+  "reason": "Překlad prohlášení a odkaz na vlastní rešerši, zbytek je názor."
+ },
+ "1996578650242637861": {
+  "kind": "hranicni",
+  "topic": "Válka na Ukrajině a Reuters o mladých dobrovolnících",
+  "reason": "Opírá se o článek Reuters, ale hlavní je názorová úvaha."
+ },
+ "1992914858434511333": {
+  "kind": "komentar",
+  "topic": "Ceny SOS projevu a ocenění advokátů",
+  "reason": "Osobní hodnocení galavečera a laureátů."
+ },
+ "1992686286860398812": {
+  "kind": "komentar",
+  "topic": "Očkování a kardiovaskulární potíže v médiích",
+  "reason": "Výzva a názor, fakta jen naznačená."
+ },
+ "1989611090502619284": {
+  "kind": "hranicni",
+  "topic": "Armáda a analýza veřejných zdrojů (kauza Růžička)",
+  "reason": "Citace generála a dopisu vojáků, ale polemický komentář."
+ },
+ "1988645648267170040": {
+  "kind": "komentar",
+  "topic": "Propagace knihy a čtené verze o studiích Pfizeru",
+  "reason": "Propagační příspěvek o vzniku projektu."
+ },
+ "1987833331489128934": {
+  "kind": "hranicni",
+  "topic": "Foltýnova slova o kompromatu a vydíratelnosti",
+  "reason": "Cituje rozhovor a klade otázky, spíše komentář s citací."
+ },
+ "1985674140339044823": {
+  "kind": "hranicni",
+  "topic": "Očkování proti chřipce a infarkt (Hyde Park)",
+  "reason": "Odkazuje na studie, ale vznikla jako reakce na TV debatu."
+ },
+ "1985018915555344425": {
+  "kind": "komentar",
+  "topic": "Reakce na Hyde Park ČT a očkování proti chřipce",
+  "reason": "Dojem z pořadu a sarkasmus."
+ },
+ "1984550155194945964": {
+  "kind": "investigativa",
+  "topic": "Public Good Projects a řízení narativů o covidu",
+  "reason": "Rekonstrukce financování a fungování projektu s odhalujícím nárokem."
+ },
+ "1983849969871208587": {
+  "kind": "komentar",
+  "topic": "Kauza Turek a role médií",
+  "reason": "Úvaha o práci médií bez nových faktů."
+ },
+ "1981990522878083310": {
+  "kind": "hranicni",
+  "topic": "Observační studie o očkování proti covidu a rakovině",
+  "reason": "Metodický rozbor studií, ale hodně polemiky a sarkasmu."
+ },
+ "1981977717240164747": {
+  "kind": "hranicni",
+  "topic": "Policejní zásah u filozofa Bolze v Německu",
+  "reason": "Převyprávění události s komentářem."
+ },
+ "1980885180026876256": {
+  "kind": "komentar",
+  "topic": "Obhajoba postoje ke kauze Turek",
+  "reason": "Polemika s komentátorem."
+ },
+ "1977699504921948443": {
+  "kind": "komentar",
+  "topic": "Kauza Turek a demokracie",
+  "reason": "Úvaha a názor."
+ },
+ "1977536171254141402": {
+  "kind": "komentar",
+  "topic": "Kauza Turek a novinářská pravidla dokládání",
+  "reason": "Esejistický komentář s osobní vzpomínkou."
+ },
+ "1976766342351962125": {
+  "kind": "hranicni",
+  "topic": "Připomínky k Národní očkovací strategii a Aarhuská úmluva",
+  "reason": "Popis podání s právním stanoviskem, ale aktivistický charakter."
+ },
+ "1976233207310774587": {
+  "kind": "komentar",
+  "topic": "Rumunské volby a dezinformace o volbách",
+  "reason": "Polemika bez faktického rozboru."
+ },
+ "1975861234948874549": {
+  "kind": "komentar",
+  "topic": "Marketing a rozdělení společnosti",
+  "reason": "Esejistická úvaha."
+ },
+ "1975846219084620005": {
+  "kind": "komentar",
+  "topic": "Progresivismus a totalita (úryvek z měsíčníku)",
+  "reason": "Názorový text."
+ },
+ "1974938859134939536": {
+  "kind": "komentar",
+  "topic": "Propad Stačilo ve volbách",
+  "reason": "Politický komentář k výsledku voleb."
+ },
+ "1974731998980722760": {
+  "kind": "komentar",
+  "topic": "Podcast o hlubokém státě a komentář k volbám",
+  "reason": "Komentář a propagace podcastu."
+ },
+ "1974014493303750877": {
+  "kind": "hranicni",
+  "topic": "Očkovací strategie a tlak na lékaře a pacienty",
+  "reason": "Citace epidemiologa a kritika strategie, ale převažuje názor."
+ },
+ "1973387371962896717": {
+  "kind": "komentar",
+  "topic": "Tisková konference k očkovací strategii a petice",
+  "reason": "Oznámení a výzva k podpoře."
+ },
+ "1973105820566168005": {
+  "kind": "hranicni",
+  "topic": "Foltýn, zákon o svobodném přístupu k informacím a ÚOOÚ",
+  "reason": "Popis vlastních žádostí, žalob a postupu úřadů, ale s emotivním komentářem."
+ },
+ "1972922488658006347": {
+  "kind": "komentar",
+  "topic": "Debata o očkování a autismu",
+  "reason": "Osobní ohlédnutí a názor."
+ },
+ "1972631260045484515": {
+  "kind": "investigativa",
+  "topic": "Diag Human: reportáž Focusu o firmě (redakční poznámka)",
+  "reason": "Přetištěný novinářský text s dokumenty, soudy a jmény."
+ },
+ "1972630823120544136": {
+  "kind": "investigativa",
+  "topic": "Kauza Diag Human a rozhodčí smlouva s ministerstvem",
+  "reason": "Rekonstrukce kauzy s dlouhým přetištěným článkem Reflexu."
+ },
+ "1972589656765055096": {
+  "kind": "komentar",
+  "topic": "Volby v Moldavsku a nová levicová totalita",
+  "reason": "Názorový text s úryvkem eseje."
+ },
+ "1972165417935241268": {
+  "kind": "hranicni",
+  "topic": "Národní očkovací strategie a vliv amerických praktik",
+  "reason": "Rozbor strategie s fakty, ale převážně aktivistický a názorový."
+ },
+ "1971681023047225462": {
+  "kind": "komentar",
+  "topic": "Intersexualita a změna pohlaví",
+  "reason": "Polemika bez zdrojů."
+ },
+ "1971606566680846402": {
+  "kind": "komentar",
+  "topic": "Změna pojišťovny kvůli očkovací strategii",
+  "reason": "Osobní rozhodnutí s citací náměstka VZP."
+ },
+ "1970853333289042028": {
+  "kind": "hranicni",
+  "topic": "Smazaný článek Zdravotnického deníku o paracetamolu",
+  "reason": "Dokládá odkazem a citací, ale jde o krátký postřeh."
+ },
+ "1968980753137754285": {
+  "kind": "hranicni",
+  "topic": "ACIP, hepatitida B a kritika článku NY Times",
+  "reason": "Cituje článek a polemizuje s ním, spíše komentář s fakty."
+ },
+ "1968790673869472177": {
+  "kind": "komentar",
+  "topic": "Odsouzení Zátka a tvrzení o vakcínách",
+  "reason": "Prohlášení a osobní postoj."
+ },
+ "1968587165060706723": {
+  "kind": "hranicni",
+  "topic": "Stratkom, KRIT a koordinace boje proti dezinformacím",
+  "reason": "Využívá odpovědi ministerstva, ale převažuje spekulace a sarkasmus."
+ },
+ "1968245281276760090": {
+  "kind": "hranicni",
+  "topic": "Svoboda slova a paragraf 312e trestního zákoníku",
+  "reason": "Vysvětlení právní úpravy a případů, ale s názorem."
+ },
+ "1968198440313061562": {
+  "kind": "komentar",
+  "topic": "Cancel culture a esej Anne Applebaumové",
+  "reason": "Citace eseje jako opora názoru."
+ },
+ "1967338804362047798": {
+  "kind": "komentar",
+  "topic": "Právo držet zbraň a tělesná integrita po atentátu na Kirka",
+  "reason": "Úvaha s kusými fakty."
+ },
+ "1967232326338814036": {
+  "kind": "komentar",
+  "topic": "Atentát na Kirka a svoboda slova",
+  "reason": "Názor na limity svobody projevu."
+ },
+ "1966240540841664753": {
+  "kind": "komentar",
+  "topic": "Parodie o očkování a nachlazení",
+  "reason": "Satirický příspěvek."
+ },
+ "1965706744811704407": {
+  "kind": "investigativa",
+  "topic": "Senátní slyšení v USA a studie Henry Ford Health",
+  "reason": "Podrobné shrnutí slyšení a studie s jmény a daty."
+ },
+ "1965367399433044025": {
+  "kind": "komentar",
+  "topic": "Spor o slovo manželství a práva stejnopohlavních párů",
+  "reason": "Osobní polemika a názor, fakta téměř chybí."
+ },
+ "1964975841831710878": {
+  "kind": "hranicni",
+  "topic": "Zvýšení doporučeného dávkování Paralenu u dětí",
+  "reason": "Polemika, ale s rekonstrukcí změny dávkování, rizik a Kennedyho oznámení."
+ },
+ "1964639320444158221": {
+  "kind": "hranicni",
+  "topic": "Paralen: změna dávek a kampaň farmaceutické firmy",
+  "reason": "Anekdotický zdroj doplněný čísly dávek a statistikou otrav."
+ },
+ "1964630003347272040": {
+  "kind": "investigativa",
+  "topic": "Kennedy, paracetamol (Tylenol) a autismus",
+  "reason": "Shrnuje zprávu WSJ s citacemi, daty o akciích a odkazem na prohlášení z roku 2021."
+ },
+ "1964455943552585912": {
+  "kind": "hranicni",
+  "topic": "Video skotských školaček v Dundee a fact-check CEDMO",
+  "reason": "Rekonstruuje kauzu se zdroji, ale závěr je komentář k důvěryhodnosti autorit."
+ },
+ "1964308245423562926": {
+  "kind": "hranicni",
+  "topic": "Polemika o očkování a poklesu dětských nemocí",
+  "reason": "Argumentuje o výskytu nemocí, ale převážně polemicky bez doložených dat."
+ },
+ "1964058843358646645": {
+  "kind": "hranicni",
+  "topic": "Proč nemoci ustoupily: hygiena vs. vakcíny",
+  "reason": "Rozbor repliky s výčtem faktorů, avšak převažuje polemika a přesvědčení."
+ },
+ "1963487800105254988": {
+  "kind": "hranicni",
+  "topic": "Ladapo a plán zrušit povinné očkování na Floridě",
+  "reason": "Fakta o Ladapovi na začátku, druhá polovina je právní a názorová argumentace."
+ },
+ "1961855346206453796": {
+  "kind": "komentar",
+  "topic": "Volební mapa a kandidátka STAČILO",
+  "reason": "Osobní politický názor bez faktického rozboru."
+ },
+ "1961775675624325493": {
+  "kind": "investigativa",
+  "topic": "James C. Smith: Reuters, Thomson Reuters Foundation a Pfizer",
+  "reason": "Rešerše propojení osoby s funkcemi, odměnou a roli v představenstvu."
+ },
+ "1961390676190413141": {
+  "kind": "hranicni",
+  "topic": "Odvolání ředitelky CDC Monarezové a dánská studie o hliníku",
+  "reason": "Přebírá zprávy o odvolání a rezignacích, doplněno komentářem."
+ },
+ "1960340722688622882": {
+  "kind": "komentar",
+  "topic": "Pozvánka na debatu o hliníku ve vakcínách",
+  "reason": "Propagační post s tvrzeními o studii bez rozboru dat."
+ },
+ "1959568434359873665": {
+  "kind": "komentar",
+  "topic": "Soudkyně Šimáčková a svoboda projevu",
+  "reason": "Polemika s titulkem a autorkou článku, převažuje názor."
+ },
+ "1959549940411048039": {
+  "kind": "hranicni",
+  "topic": "Metoda lehkého posunu a Společnost nedůvěry",
+  "reason": "Rozbor metodiky průzkumu Společnost nedůvěry, ale rámováno esejistickým komentářem."
+ },
+ "1959207176309776675": {
+  "kind": "komentar",
+  "topic": "Dokument Velký vlastenecký výlet",
+  "reason": "Úvaha a hodnocení dokumentu, bez dokladů."
+ },
+ "1958910267577737356": {
+  "kind": "hranicni",
+  "topic": "Zpráva SAV o DNA ve vakcínách proti covidu",
+  "reason": "Reaguje na konkrétní zprávu s citacemi a technickou argumentací, ale polemicky."
+ },
+ "1957459358557581583": {
+  "kind": "komentar",
+  "topic": "Spor na Facebooku kolem Rajchla",
+  "reason": "Osobní reakce a invektivy."
+ },
+ "1955760479076540556": {
+  "kind": "komentar",
+  "topic": "Podcast o hliníku a dánské studii",
+  "reason": "Osobní post s propagací podcastu a obecnými tvrzeními."
+ },
+ "1955378935807561840": {
+  "kind": "komentar",
+  "topic": "Covid jako respirační virus a očkování",
+  "reason": "Názorová odpověď bez zdrojů."
+ },
+ "1955287303489749033": {
+  "kind": "komentar",
+  "topic": "Dokument o mRNA vakcínách",
+  "reason": "Emotivní dojem z dokumentu s několika tvrzeními bez zdrojů."
+ },
+ "1955180895385550890": {
+  "kind": "komentar",
+  "topic": "Předvolební nálada a vysmívání odpůrců",
+  "reason": "Politický komentář bez faktů."
+ },
+ "1954252119243948543": {
+  "kind": "hranicni",
+  "topic": "Zrušení projektů mRNA vakcín a vývoj kolem Prasada",
+  "reason": "Shrnuje události a ohlasy v médiích, ale s mnoha spekulacemi."
+ },
+ "1954173987673587925": {
+  "kind": "hranicni",
+  "topic": "Národní očkovací strategie a podmiňování služeb",
+  "reason": "Tvrzení o strategii a pojišťovnách, převážně varovný komentář."
+ },
+ "1953418861958602819": {
+  "kind": "komentar",
+  "topic": "Kennedy a zrušení smluv na mRNA vakcíny",
+  "reason": "Úvaha a komentář k zprávě."
+ },
+ "1953050815062544640": {
+  "kind": "komentar",
+  "topic": "Spor o termín Okamura dobra",
+  "reason": "Polemika s Šídlem bez faktů."
+ },
+ "1952754447521608103": {
+  "kind": "komentar",
+  "topic": "Spor o etiku novinářů: Klempíř, Honzejk, Půr",
+  "reason": "Komentář k mediálnímu sporu s několika fakty jako kulisou."
+ },
+ "1952679064642179287": {
+  "kind": "komentar",
+  "topic": "Reakce Nerudové a podcast s Honzejkem",
+  "reason": "Polemika s osobami v mediálním sporu."
+ },
+ "1952447767365787987": {
+  "kind": "hranicni",
+  "topic": "Oprava: podcast Nerudové a Honzejka a načasování kandidatur",
+  "reason": "Časová rekonstrukce k opravě chyby, ale účelem je polemika."
+ },
+ "1950529305458442258": {
+  "kind": "hranicni",
+  "topic": "Odchod Prasada z FDA a lék Elevidys",
+  "reason": "Vypráví průběh kauzy, ale s mnoha hodnotícími soudy."
+ },
+ "1950307072194625537": {
+  "kind": "hranicni",
+  "topic": "Britská vláda platí influencerům za propagandu",
+  "reason": "Převypráví investigativní text (smlouvy, částky, agentura), jen krátce komentuje."
+ },
+ "1946194363115045358": {
+  "kind": "komentar",
+  "topic": "Odpověď uživateli s vloženým textem z AI",
+  "reason": "Reakce v diskusi bez vlastních faktů."
+ },
+ "1943408930883015011": {
+  "kind": "komentar",
+  "topic": "Obhajoba dosavadních postojů k pandemii",
+  "reason": "Sebeobhajoba bez konkrétních dokladů."
+ },
+ "1942651139708838163": {
+  "kind": "komentar",
+  "topic": "Vládní zmocněnec Foltýn a výhrůžky novinářům",
+  "reason": "Osobní stížnost a otázky, bez faktů."
+ },
+ "1941397034918900078": {
+  "kind": "hranicni",
+  "topic": "Výpadek proudu v ČR, OZE a přenosová soustava",
+  "reason": "Cituje technické informace o vedení V411, ale převažuje názor."
+ },
+ "1940744717207032005": {
+  "kind": "komentar",
+  "topic": "Fact-checking a delegovaná cenzura",
+  "reason": "Polemika s textem Žantovského, názor."
+ },
+ "1940707876978282751": {
+  "kind": "hranicni",
+  "topic": "Studie o long covidu u očkovaných zdravotníků",
+  "reason": "Popisuje design a výsledek konkrétní studie, doprovázeno ostrým komentářem."
+ },
+ "1940404851784949793": {
+  "kind": "hranicni",
+  "topic": "Fürstova studie o plodnosti a kritika Konvalinky",
+  "reason": "Rozebírá studii a metodu, ale ve formě polemiky."
+ },
+ "1940144089413890352": {
+  "kind": "komentar",
+  "topic": "Rozhovor RFK s Tuckerem Carlsonem a Konvalinka",
+  "reason": "Reakce a názor na rozhovor, s odkazy na vlastní rozbory."
+ },
+ "1938237065834995999": {
+  "kind": "komentar",
+  "topic": "Soutěž Hrdina svobody a zpráva o extremismu",
+  "reason": "Výzva s krátkým citátem ze zprávy, převažuje apel."
+ },
+ "1938124133704847442": {
+  "kind": "hranicni",
+  "topic": "Povinná registrace firem u ČT a ČRo",
+  "reason": "Vysvětluje podmínky povinnosti a termíny, spojeno s politickou kritikou."
+ },
+ "1937800009535090709": {
+  "kind": "komentar",
+  "topic": "Lipavský a rozhlasové a televizní poplatky",
+  "reason": "Argumentuje z citace, ale jde o sarkastický komentář."
+ },
+ "1936685407195836521": {
+  "kind": "komentar",
+  "topic": "Dění v České televizi a petice zpravodajců",
+  "reason": "Komentář s drby a spekulacemi."
+ }
+}

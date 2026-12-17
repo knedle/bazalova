@@ -130,3 +130,18 @@ a { color: var(--accent); }
   .col-post { padding: 18px; }
   .col-ai { border-left: 0; border-top: 1px solid var(--line); padding: 0 18px 32px; }
 }
+
+/* --- typ textu --- */
+.kinds { display: flex; margin-top: 8px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.kinds button {
+  flex: 1; padding: 5px 4px; font: 12px var(--sans); color: var(--muted);
+  background: var(--panel); border: 0; border-right: 1px solid var(--line); cursor: pointer;
+}
+.kinds button:last-child { border-right: 0; }
+.kinds button[aria-pressed=true] { background: var(--accent); color: #fff; }
+.item.k-hranicni .title, .item.k-komentar .title { color: var(--muted); }
+.kind {
+  display: inline-block; margin-bottom: 8px; padding: 2px 9px; font-size: 12px;
+  border-radius: 10px; border: 1px solid var(--line); color: var(--muted); cursor: help;
+}
+.kind.k-investigativa { border-color: var(--accent); color: var(--accent); }

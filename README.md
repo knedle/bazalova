@@ -1,0 +1,39 @@
+# Angelika Bazalová – investigativec, nebo fanatik?
+
+Jednostránkový web: dlouhé posty z účtu [@GeGvendy](https://x.com/GeGvendy) a jejich rozbory od tří AI (Gemini, ChatGPT, Grok) se stejným promptem.
+
+https://knedle.github.io/bazalova/
+
+## Rozložení
+
+- **vlevo**: seznam témat (datum + titulek z první věty), hledání v textu, filtr „jen s rozborem“, tečky ukazují, které AI už rozbor mají
+- **uprostřed**: plný text postu, odkaz na zdroj na X, statistiky, obrázky, citovaný tweet
+- **vpravo**: záložky Gemini / ChatGPT / Grok s rozborem; když chybí, tlačítko zkopíruje prompt i s textem
+
+Odkaz na konkrétní post: `#<id tweetu>`.
+
+## Data
+
+- `data/posts.json` – generuje `tools/extract.py` z exportu twitter-downloaderu (vlastní posty, ne retweety, aspoň 1500 znaků):
+  ```
+  python -I tools/extract.py "E:/docker/twitter downloader/out/GeGvendy/GeGvendy.jsonl"
+  ```
+  Ručně upravený titulek přežije další běh, když u postu nastavíš `"titleManual": true`.
+- `data/analyses.json` – rozbory, klíčem je id tweetu:
+  ```json
+  {
+    "2133360000802185266": {
+      "gemini":  { "model": "Gemini 3 Pro", "date": "2026-12-18", "text": "markdown…" },
+      "chatgpt": { "model": "GPT-5", "date": "2026-12-18", "text": "…" },
+      "grok":    { "model": "Grok 4", "date": "2026-12-18", "text": "…" }
+    }
+  }
+  ```
+  Text se vykresluje jako jednoduchý markdown (nadpisy `#`, `**tučně**`, `*kurzíva*`, seznamy, odkazy).
+- `prompt.md` – pevný prompt; `{{DATUM}}` a `{{TEXT}}` se nahradí daty postu.
+
+## Lokálně
+
+```
+python -m http.server 8000 --directory bazalova
+```

@@ -1,0 +1,184 @@
+(() => {
+  const AIS = [
+    { key: "gemini", name: "Gemini" },
+    { key: "chatgpt", name: "ChatGPT" },
+    { key: "grok", name: "Grok" },
+  ];
+  const MONTHS = ["leden", "únor", "březen", "duben", "květen", "červen",
+    "červenec", "srpen", "září", "říjen", "listopad", "prosinec"];
+
+  const $ = (id) => document.getElementById(id);
+  const state = { posts: [], analyses: {}, prompt: "", current: null,
+    ai: localStorage.getItem("bazalova.ai") || "gemini" };
+
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+  const fmtDate = (iso) => {
+    const d = new Date(iso + "Z");
+    return d.toLocaleDateString("cs-CZ", { day: "numeric", month: "numeric", year: "numeric" });
+  };
+  const fmtNum = (n) => (n == null ? "–" : n.toLocaleString("cs-CZ"));
+
+  // URL a @zmínky jako odkazy, odstavce podle prázdných řádků
+  const linkify = (s) => esc(s)
+    .replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`)
+    .replace(/(^|[\s(])@(\w{1,15})/g, '$1<a href="https://x.com/$2" target="_blank" rel="noopener">@$2</a>');
+
+  const paragraphs = (text) => text.trim().split(/\n\s*\n/)
+    .map((p) => `<p>${linkify(p).replace(/\n/g, "<br>")}</p>`).join("");
+
+  // Minimální markdown pro rozbory: nadpisy, tučné, kurzíva, seznamy, odstavce
+  const md = (src) => {
+    const inline = (s) => esc(s)
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
+      .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    const out = [];
+    let list = null;
+    const closeList = () => { if (list) { out.push(`</${list}>`); list = null; } };
+    let para = [];
+    const flush = () => { if (para.length) { out.push(`<p>${para.map(inline).join("<br>")}</p>`); para = []; } };
+    for (const line of src.replace(/\r/g, "").split("\n")) {
+      let m;
+      if (!line.trim()) { flush(); closeList(); continue; }
+      if ((m = line.match(/^(#{1,4})\s+(.*)/))) {
+        flush(); closeList();
+        const lvl = Math.min(m[1].length + 2, 6);
+        out.push(`<h${lvl}>${inline(m[2])}</h${lvl}>`);
+      } else if ((m = line.match(/^\s*[-*•]\s+(.*)/)) || (m = line.match(/^\s*\d+[.)]\s+(.*)/))) {
+        flush();
+        const type = /^\s*\d/.test(line) ? "ol" : "ul";
+        if (list !== type) { closeList(); out.push(`<${type}>`); list = type; }
+        out.push(`<li>${inline(m[1])}</li>`);
+      } else {
+        closeList();
+        para.push(line);
+      }
+    }
+    flush(); closeList();
+    return out.join("");
+  };
+
+  const analyzedCount = (id) => {
+    const a = state.analyses[id];
+    return a ? AIS.filter((x) => a[x.key] && a[x.key].text).length : 0;
+  };
+
+  // ---------- levý sloupec ----------
+  function renderList() {
+    const q = $("q").value.trim().toLowerCase();
+    const only = $("onlyAnalyzed").checked;
+    const items = state.posts.filter((p) =>
+      (!only || analyzedCount(p.id) > 0) &&
+      (!q || p.text.toLowerCase().includes(q) || p.title.toLowerCase().includes(q)));
+
+    $("count").textContent = `${items.length} z ${state.posts.length} příspěvků`;
+
+    let html = "", lastMonth = "";
+    for (const p of items) {
+      const d = new Date(p.date + "Z");
+      const month = `${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+      if (month !== lastMonth) { html += `<h3 class="month">${month}</h3>`; lastMonth = month; }
+      const n = analyzedCount(p.id);
+      const dots = AIS.map((a) => `<i class="dot ${a.key} ${state.analyses[p.id]?.[a.key]?.text ? "on" : ""}" title="${a.name}"></i>`).join("");
+      html += `<a href="#${p.id}" class="item ${p.id === state.current?.id ? "active" : ""}" data-id="${p.id}">
+        <span class="meta"><time>${fmtDate(p.date)}</time><span class="dots" aria-label="${n} ze 3 rozborů">${dots}</span></span>
+        <span class="title">${esc(p.title)}</span>
+      </a>`;
+    }
+    $("list").innerHTML = html || `<p class="empty">Nic nenalezeno.</p>`;
+  }
+
+  // ---------- prostřední sloupec ----------
+  function renderPost() {
+    const p = state.current;
+    if (!p) { $("post").innerHTML = `<p class="empty">Vyber téma vlevo.</p>`; return; }
+    const photos = p.photos.map((u) =>
+      `<a href="${esc(u)}?name=large" target="_blank" rel="noopener"><img src="${esc(u)}?name=small" alt="Obrázek z příspěvku" loading="lazy"></a>`).join("");
+    const quoted = p.quoted ? `<blockquote class="quoted">
+        <div class="qhead">Cituje <a href="${esc(p.quoted.url)}" target="_blank" rel="noopener">@${esc(p.quoted.user)}</a></div>
+        ${paragraphs(p.quoted.text)}</blockquote>` : "";
+    $("post").innerHTML = `
+      <header class="post-head">
+        <time>${new Date(p.date + "Z").toLocaleString("cs-CZ", { dateStyle: "long", timeStyle: "short" })}</time>
+        <h2>${esc(p.title)}</h2>
+        <div class="src">
+          Zdroj: <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace("https://", ""))}</a>
+          ${p.reply ? `<span class="tag">odpověď @${esc(p.replyTo || "?")}</span>` : ""}
+          ${p.video ? `<span class="tag">obsahuje video</span>` : ""}
+        </div>
+        <div class="stats">
+          <span title="Zobrazení">👁 ${fmtNum(p.stats.views)}</span>
+          <span title="Líbí se">♥ ${fmtNum(p.stats.likes)}</span>
+          <span title="Reposty">⟲ ${fmtNum(p.stats.retweets)}</span>
+          <span title="Odpovědi">💬 ${fmtNum(p.stats.replies)}</span>
+          <span title="Délka textu">${fmtNum(p.chars)} znaků</span>
+        </div>
+      </header>
+      <div class="post-text">${paragraphs(p.text)}</div>
+      ${photos ? `<div class="photos">${photos}</div>` : ""}
+      ${quoted}`;
+    $("post").parentElement.scrollTop = 0;
+  }
+
+  // ---------- pravý sloupec ----------
+  const promptFor = (p) => state.prompt
+    .replace("{{DATUM}}", fmtDate(p.date))
+    .replace("{{TEXT}}", p.text.trim());
+
+  function renderAI() {
+    const p = state.current;
+    const a = p ? state.analyses[p.id] || {} : {};
+    $("tabs").innerHTML = AIS.map((x) => `<button role="tab" class="tab ${x.key}"
+        aria-selected="${x.key === state.ai}" data-ai="${x.key}">${x.name}${a[x.key]?.text ? "" : ' <span class="none">–</span>'}</button>`).join("");
+
+    if (!p) { $("analysis").innerHTML = ""; return; }
+    const r = a[state.ai];
+    const ai = AIS.find((x) => x.key === state.ai);
+    if (r && r.text) {
+      $("analysis").innerHTML = `<div class="ai-meta">${esc(r.model || ai.name)}${r.date ? " · " + esc(fmtDate(r.date)) : ""}</div>
+        <div class="ai-text">${md(r.text)}</div>`;
+    } else {
+      $("analysis").innerHTML = `<div class="ai-empty">
+        <p>Rozbor od <strong>${ai.name}</strong> k tomuto příspěvku zatím chybí.</p>
+        <button type="button" id="copyPrompt">Zkopírovat prompt s textem</button>
+        <p class="hint">Vlož do ${ai.name}, odpověď ulož do <code>data/analyses.json</code> pod id <code>${p.id}</code>.</p>
+      </div>`;
+      $("copyPrompt").onclick = async (e) => {
+        await navigator.clipboard.writeText(promptFor(p));
+        e.target.textContent = "Zkopírováno ✓";
+      };
+    }
+    $("promptText").textContent = state.prompt;
+  }
+
+  // ---------- routing ----------
+  function select(id) {
+    state.current = state.posts.find((p) => p.id === id) || null;
+    document.body.classList.toggle("has-post", !!state.current);
+    renderList(); renderPost(); renderAI();
+    const el = document.querySelector(`.item[data-id="${id}"]`);
+    if (el) el.scrollIntoView({ block: "nearest" });
+  }
+
+  $("tabs").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-ai]");
+    if (!b) return;
+    state.ai = b.dataset.ai;
+    localStorage.setItem("bazalova.ai", state.ai);
+    renderAI();
+  });
+  $("q").addEventListener("input", renderList);
+  $("onlyAnalyzed").addEventListener("change", renderList);
+  window.addEventListener("hashchange", () => select(location.hash.slice(1)));
+
+  Promise.all([
+    fetch("data/posts.json").then((r) => r.json()),
+    fetch("data/analyses.json").then((r) => r.json()).catch(() => ({})),
+    fetch("prompt.md").then((r) => r.text()).catch(() => ""),
+  ]).then(([posts, analyses, prompt]) => {
+    state.posts = posts; state.analyses = analyses; state.prompt = prompt;
+    select(location.hash.slice(1) || posts[0]?.id);
+  });
+})();

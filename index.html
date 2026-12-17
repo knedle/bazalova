@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angelika Bazalová - investigativec nebo fanatik</title>
+<meta name="description" content="Dlouhé posty Angeliky Bazalové (@GeGvendy) a jejich rozbory od Gemini, ChatGPT a Groku.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <h1>Angelika Bazalová <span>investigativec, nebo fanatik?</span></h1>
+  <p class="sub">Dlouhé posty z účtu <a href="https://x.com/GeGvendy" target="_blank" rel="noopener">@GeGvendy</a> a co na ně říkají tři různé AI. Stejný prompt, nezávislé odpovědi.</p>
+</header>
+
+<main class="cols">
+  <aside class="col col-list" aria-label="Seznam témat">
+    <div class="list-tools">
+      <input type="search" id="q" placeholder="Hledat v textech…" autocomplete="off">
+      <label class="chk"><input type="checkbox" id="onlyAnalyzed"> jen s rozborem</label>
+      <div class="count" id="count"></div>
+    </div>
+    <nav id="list"></nav>
+  </aside>
+
+  <section class="col col-post" aria-label="Text příspěvku">
+    <article id="post"><p class="empty">Vyber téma vlevo.</p></article>
+  </section>
+
+  <section class="col col-ai" aria-label="Rozbory AI">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="analysis" role="tabpanel"></div>
+    <details class="prompt">
+      <summary>Použitý prompt</summary>
+      <pre id="promptText"></pre>
+    </details>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

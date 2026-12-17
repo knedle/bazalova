@@ -12,6 +12,7 @@
     investigativa: "tváří se jako investigativa",
     hranicni: "hraniční: komentář s fakty",
     komentar: "komentář / dojem",
+    pretisk: "přetisk cizího článku – vyřazeno",
   };
   const state = { posts: [], analyses: {}, cls: {}, prompt: "", current: null,
     ai: localStorage.getItem("bazalova.ai") || "gemini",

@@ -19,7 +19,7 @@ Odkaz na konkrétní post: `#<id tweetu>`.
   python -I tools/extract.py "E:/docker/twitter downloader/out/GeGvendy/GeGvendy.jsonl"
   ```
   Ručně upravený titulek přežije další běh, když u postu nastavíš `"titleManual": true`.
-- `data/classification.json` – ruční/AI zařazení každého postu (klíč = id tweetu): `kind` = `investigativa` (tváří se jako investigativa / novinářský článek), `hranicni` (komentář s podstatnou faktickou částí) nebo `komentar` (dojmy z TV, reakce, polemika), dál `topic` (věcný titulek místo první věty) a `reason`. Levý sloupec podle toho filtruje (výchozí: jen investigativa). Nové posty bez záznamu se ukážou jen ve filtru „Vše“.
+- `data/classification.json` – ruční/AI zařazení každého postu (klíč = id tweetu): `kind` = `investigativa` (tváří se jako investigativa / novinářský článek), `hranicni` (komentář s podstatnou faktickou částí), `komentar` (dojmy z TV, reakce, polemika) nebo `pretisk` (cizí článek, vyřazeno – vidět jen ve filtru „Vše“), dál `topic` (věcný titulek místo první věty) a `reason`. Levý sloupec podle toho filtruje (výchozí: jen investigativa). Nové posty bez záznamu se ukážou jen ve filtru „Vše“.
 - `data/analyses.json` – rozbory, klíčem je id tweetu:
   ```json
   {

@@ -995,14 +995,14 @@
   "reason": "Osobní ohlédnutí a názor."
  },
  "1972631260045484515": {
-  "kind": "investigativa",
+  "kind": "pretisk",
   "topic": "Diag Human: reportáž Focusu o firmě (redakční poznámka)",
-  "reason": "Přetištěný novinářský text s dokumenty, soudy a jmény."
+  "reason": "Přetištěný cizí článek (Focus), ne vlastní text autorky – vyřazeno z rozborů."
  },
  "1972630823120544136": {
-  "kind": "investigativa",
+  "kind": "pretisk",
   "topic": "Kauza Diag Human a rozhodčí smlouva s ministerstvem",
-  "reason": "Rekonstrukce kauzy s dlouhým přetištěným článkem Reflexu."
+  "reason": "Přetištěný cizí článek (Focus), ne vlastní text autorky – vyřazeno z rozborů."
  },
  "1972589656765055096": {
   "kind": "komentar",

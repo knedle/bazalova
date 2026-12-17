@@ -39,31 +39,50 @@
   const paragraphs = (text) => text.trim().split(/\n\s*\n/)
     .map((p) => `<p>${linkify(p).replace(/\n/g, "<br>")}</p>`).join("");
 
-  // Minimální markdown pro rozbory: nadpisy, tučné, kurzíva, seznamy, odstavce
+  // Jednoduchý markdown pro rozbory: nadpisy, tučné, kurzíva, odkazy, kód,
+  // seznamy (i s pokračovacími řádky odsazenými mezerami), citace, tabulky, čára
   const md = (src) => {
     const inline = (s) => esc(s)
+      .replace(/`([^`]+)`/g, "<code>$1</code>")
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
       .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
     const out = [];
-    let list = null;
+    let list = null, para = [], quote = [], table = [];
     const closeList = () => { if (list) { out.push(`</${list}>`); list = null; } };
-    let para = [];
-    const flush = () => { if (para.length) { out.push(`<p>${para.map(inline).join("<br>")}</p>`); para = []; } };
+    const flush = () => {
+      if (para.length) { out.push(`<p>${para.map(inline).join("<br>")}</p>`); para = []; }
+      if (quote.length) { out.push(`<blockquote>${quote.map(inline).join("<br>")}</blockquote>`); quote = []; }
+      if (table.length) {
+        const rows = table.filter((r) => !/^\|[\s:|-]+\|$/.test(r))
+          .map((r) => r.replace(/^\||\|$/g, "").split("|").map((c) => inline(c.trim())));
+        out.push(`<div class="tbl"><table><thead><tr>${rows[0].map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>` +
+          rows.slice(1).map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("") + "</tbody></table></div>");
+        table = [];
+      }
+    };
     for (const line of src.replace(/\r/g, "").split("\n")) {
       let m;
       if (!line.trim()) { flush(); closeList(); continue; }
-      if ((m = line.match(/^(#{1,4})\s+(.*)/))) {
+      if (list && /^\s{2,}\S/.test(line) && !/^\s*([-*•]|\d+[.)])\s/.test(line)) {
+        out[out.length - 1] = out[out.length - 1].replace(/<\/li>$/, `<br>${inline(line.trim())}</li>`);
+      } else if ((m = line.match(/^(#{1,5})\s+(.*)/))) {
         flush(); closeList();
-        const lvl = Math.min(m[1].length + 2, 6);
+        const lvl = Math.min(m[1].length + 1, 6);
         out.push(`<h${lvl}>${inline(m[2])}</h${lvl}>`);
-      } else if ((m = line.match(/^\s*[-*•]\s+(.*)/)) || (m = line.match(/^\s*\d+[.)]\s+(.*)/))) {
+      } else if (/^\s*(---|\*\*\*)\s*$/.test(line)) {
+        flush(); closeList(); out.push("<hr>");
+      } else if (line.startsWith("|")) {
+        closeList(); if (para.length || quote.length) flush(); table.push(line.trim());
+      } else if ((m = line.match(/^>\s?(.*)/))) {
+        closeList(); if (para.length || table.length) flush(); quote.push(m[1]);
+      } else if ((m = line.match(/^\s*[-*•]\s+(.*)/)) || (m = line.match(/^\s*(\d+)[.)]\s+(.*)/))) {
         flush();
-        const type = /^\s*\d/.test(line) ? "ol" : "ul";
-        if (list !== type) { closeList(); out.push(`<${type}>`); list = type; }
-        out.push(`<li>${inline(m[1])}</li>`);
+        const type = m.length === 3 ? "ol" : "ul";
+        if (list !== type) { closeList(); out.push(type === "ol" ? `<ol start="${m[1]}">` : "<ul>"); list = type; }
+        out.push(`<li>${inline(m[m.length - 1])}</li>`);
       } else {
-        closeList();
+        closeList(); if (quote.length || table.length) flush();
         para.push(line);
       }
     }
@@ -192,10 +211,10 @@
   window.addEventListener("hashchange", () => select(location.hash.slice(1)));
 
   Promise.all([
-    fetch("data/posts.json").then((r) => r.json()),
-    fetch("data/analyses.json").then((r) => r.json()).catch(() => ({})),
-    fetch("prompt.md").then((r) => r.text()).catch(() => ""),
-    fetch("data/classification.json").then((r) => r.json()).catch(() => ({})),
+    fetch("data/posts.json", { cache: "no-cache" }).then((r) => r.json()),
+    fetch("data/analyses.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({})),
+    fetch("prompt.md", { cache: "no-cache" }).then((r) => r.text()).catch(() => ""),
+    fetch("data/classification.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({})),
   ]).then(([posts, analyses, prompt, cls]) => {
     state.posts = posts; state.analyses = analyses; state.prompt = prompt; state.cls = cls;
     select(location.hash.slice(1) || posts.find(kindOk)?.id || posts[0]?.id);

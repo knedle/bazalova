@@ -106,7 +106,18 @@ a { color: var(--accent); }
 .tab.grok[aria-selected=true] { border-bottom-color: var(--grok); }
 .ai-meta { font-size: 12px; color: var(--muted); margin: 14px 0 6px; }
 .ai-text { font-size: 14.5px; }
-.ai-text h3, .ai-text h4 { font: 700 15px/1.3 var(--sans); margin: 1.2em 0 .4em; }
+.ai-text h2 { font: 700 18px/1.3 var(--serif); margin: 1.2em 0 .5em; }
+.ai-text h3 { font: 700 16px/1.3 var(--serif); margin: 1.4em 0 .5em; padding-top: .6em; border-top: 1px solid var(--line); }
+.ai-text h4, .ai-text h5, .ai-text h6 { font: 700 14.5px/1.35 var(--sans); margin: 1.1em 0 .4em; }
+.ai-text > :first-child { margin-top: 0; border-top: 0; padding-top: 0; }
+.ai-text p { margin: 0 0 .7em; }
+.ai-text blockquote { margin: .6em 0; padding: 4px 12px; border-left: 3px solid var(--line); color: var(--muted); font-style: italic; }
+.ai-text code { font-size: 13px; background: var(--panel); padding: 0 3px; border-radius: 3px; }
+.ai-text hr { border: 0; border-top: 1px solid var(--line); margin: 1.2em 0; }
+.ai-text .tbl { overflow-x: auto; margin: .8em 0; }
+.ai-text table { border-collapse: collapse; font-size: 13px; width: 100%; }
+.ai-text th, .ai-text td { border: 1px solid var(--line); padding: 4px 7px; text-align: left; vertical-align: top; }
+.ai-text th { background: var(--panel); }
 .ai-text ul, .ai-text ol { padding-left: 1.3em; }
 .ai-text li { margin-bottom: .35em; }
 .ai-empty { margin-top: 28px; padding: 18px; border: 1px dashed var(--line); border-radius: 8px; text-align: center; color: var(--muted); }

@@ -20,17 +20,15 @@ Odkaz na konkrétní post: `#<id tweetu>`.
   ```
   Ručně upravený titulek přežije další běh, když u postu nastavíš `"titleManual": true`.
 - `data/classification.json` – ruční/AI zařazení každého postu (klíč = id tweetu): `kind` = `investigativa` (tváří se jako investigativa / novinářský článek), `hranicni` (komentář s podstatnou faktickou částí), `komentar` (dojmy z TV, reakce, polemika) nebo `pretisk` (cizí článek, vyřazeno – vidět jen ve filtru „Vše“), dál `topic` (věcný titulek místo první věty) a `reason`. Levý sloupec podle toho filtruje (výchozí: jen investigativa). Nové posty bez záznamu se ukážou jen ve filtru „Vše“.
-- `data/analyses.json` – rozbory, klíčem je id tweetu:
-  ```json
-  {
-    "2133360000802185266": {
-      "gemini":  { "model": "Gemini 3 Pro", "date": "2026-12-18", "text": "markdown…" },
-      "chatgpt": { "model": "GPT-5", "date": "2026-12-18", "text": "…" },
-      "grok":    { "model": "Grok 4", "date": "2026-12-18", "text": "…" }
-    }
-  }
+- `data/rozbory/<id>-<ai>.md` – **zdroj rozborů**, jeden MD soubor na post a AI (`gemini`, `chatgpt`, `grok`). Odpověď AI se ukládá doslovně, jen s hlavičkou:
   ```
-  Text se vykresluje jako jednoduchý markdown (nadpisy `#`, `**tučně**`, `*kurzíva*`, seznamy, odkazy).
+  ---
+  model: Grok (režim Fast, bez Premium)
+  date: 2026-12-17
+  source: https://x.com/i/grok
+  ---
+  ```
+  Pak `python -I tools/build-analyses.py` z nich sestaví `data/analyses.json`, který čte stránka. Vykresluje se jednoduchý markdown: nadpisy, tučné/kurzíva, odkazy, seznamy, citace `>`, tabulky.
 - `prompt.md` – pevný prompt; `{{DATUM}}` a `{{TEXT}}` se nahradí daty postu.
 
 ## Lokálně

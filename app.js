@@ -42,7 +42,7 @@
   // Jednoduchý markdown pro rozbory: nadpisy, tučné, kurzíva, odkazy, kód,
   // seznamy (i s pokračovacími řádky odsazenými mezerami), citace, tabulky, čára
   const md = (src) => {
-    const inline = (s) => esc(s)
+    const inline = (s) => esc(s.replace(/\\$/, "")) // „\“ na konci řádku = zalomení
       .replace(/`([^`]+)`/g, "<code>$1</code>")
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")

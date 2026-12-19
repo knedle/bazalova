@@ -30,6 +30,9 @@ Odkaz na konkrétní post: `#<id tweetu>`.
   ```
   Pak `python -I tools/build-analyses.py` z nich sestaví `data/analyses.json`, který čte stránka. Vykresluje se jednoduchý markdown: nadpisy, tučné/kurzíva, odkazy, seznamy, citace `>`, tabulky.
 - `prompt.md` – pevný prompt; `{{DATUM}}` a `{{TEXT}}` se nahradí daty postu.
+- Pomocné skripty pro ruční sběr rozborů (Windows, pracují se schránkou):
+  - `python tools/next.py` – najde nejnovější investigativní post bez rozboru, sestaví prompt a dá ho do schránky.
+  - `python tools/save.py <id> <gemini|chatgpt|grok> <délka>` – uloží odpověď ze schránky do `data/rozbory/`: odstraní ohrady bloku kódu, zkontroluje délku a duplicitu s jiným AI, doplní hlavičku s dnešním datem. Délka `-1` = bez kontroly.
 
 ## Lokálně
 
